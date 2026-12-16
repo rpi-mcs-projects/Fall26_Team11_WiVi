@@ -1,0 +1,2 @@
+Suppression 55.42 dB | +10.88 dB vs Zero IQ | p = -1.05646618+0.06792048j
+TX1 reference change -0.11 dB | Final null vs best probe +5.69 dB. Weight held in Nulled mode.
